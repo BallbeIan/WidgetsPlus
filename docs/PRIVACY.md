@@ -6,7 +6,7 @@ WidgetsPlus is a collection of home screen widgets for Android. It has clock, we
 
 ## What WidgetsPlus stores
 
-Your settings (such as your places, events and lists of symbols), the last data fetched and what each widget shows are stored **only on your phone**, in the app's private storage. The developer cannot see them. There is no WidgetsPlus server.
+Your settings (such as your places, events and lists of symbols), the last data fetched and what each widget shows are stored **only on your phone**, in the app's private storage. quietloop, the publisher, cannot see them. There is no WidgetsPlus server.
 
 ## What is sent over the internet
 
